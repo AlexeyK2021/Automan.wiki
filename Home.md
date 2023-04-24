@@ -3,4 +3,7 @@
 
 ![Варианты использования приложения](https://user-images.githubusercontent.com/73544093/233989003-6240bb0f-b8f4-4cae-8c6e-6513c32f7bea.png)
 
+### Как я могу добавить планируемые расходы в категориях?
+
+![Варианты использования приложения (1)](https://user-images.githubusercontent.com/73544093/233997056-1e880645-415b-418c-87cd-9af2afc52f8e.png)
 
