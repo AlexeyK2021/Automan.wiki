@@ -1,7 +1,7 @@
 ##  Приложение для учета расходов на автомобиль "AutoCost".
 Здесь вы найдете информацию о различных вариантах использования приложения и различных фичах.
 
-<img src="https://user-images.githubusercontent.com/73544093/233989003-6240bb0f-b8f4-4cae-8c6e-6513c32f7bea.png" height=600>
+<img src="https://user-images.githubusercontent.com/73544093/233989003-6240bb0f-b8f4-4cae-8c6e-6513c32f7bea.png">
 
 ### Как я могу добавить планируемые расходы в категориях?
 
